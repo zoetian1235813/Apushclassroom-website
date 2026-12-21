@@ -15,10 +15,11 @@ export const HomeView = ({ units, onNavigate, onUnitClick, canAccessUnit = () =>
   <div className="space-y-8">
     <section className="study-hero">
       <p className="editorial-label">THE APUSH CLASSROOM / 全程学习</p>
-      <h2>读懂历史脉络，<br /><span>练出 AP 5 分实力。</span></h2>
-      <p className="mt-6 max-w-xl text-base leading-8 text-slate-600">从单元知识到材料分析，再到 SAQ、DBQ 与 LEQ 写作。跟着课堂进度，一步步把“看懂了”变成“会作答”。</p>
+      <h2>读懂历史脉络，<br /><span>用证据写出解释。</span></h2>
+      <p className="mt-6 max-w-xl text-base leading-8 text-slate-600">从一张航线图开始，追踪作物与疾病的传播，再用一段英文解释大西洋两岸的变化。</p>
       <div className="mt-7 flex flex-wrap gap-3">
-        <button className="study-primary" type="button" onClick={() => units[0] && onUnitClick(units[0])}>免费开始 Unit 1 <ArrowRight size={17} /></button>
+        <a className="study-primary" href="./exchange.html">体验 Unit 1 互动微课 <ArrowRight size={17} /></a>
+        <button className="study-secondary" type="button" onClick={() => units[0] && onUnitClick(units[0])}>免费开始 Unit 1 <ArrowRight size={17} /></button>
         <a className="study-secondary" href="#ap-vault-practice">进入 AP Vault 练习</a>
       </div>
       <div className="hero-facts"><span>9 个单元</span><span>{units.reduce((sum, unit) => sum + unit.topics.length, 0)} 个主题</span><span>1491–至今</span><span>中英双语学习</span></div>
